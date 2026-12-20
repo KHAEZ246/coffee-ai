@@ -1,0 +1,352 @@
+[
+  {
+    "id": "wcr-coffee-varieties",
+    "title": "World Coffee Research Coffee Varieties Catalog",
+    "author": "World Coffee Research",
+    "year": "n.d.",
+    "publisher": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/",
+    "page_label": "Katalog varietas Arabika dan Robusta (web)",
+    "license": "WCR menyatakan katalog dapat digunakan dan disebarkan secara luas; periksa syarat terbaru di situs."
+  },
+  {
+    "id": "itc-coffee-guide-2021",
+    "title": "The Coffee Guide (Fourth Edition)",
+    "author": "International Trade Centre; technical authors include Philip von der Goltz and Sarah Charles",
+    "year": "2021",
+    "publisher": "International Trade Centre, Geneva",
+    "url": "https://www.intracen.org/sites/default/files/uploadedFiles/intracenorg/Content/Publications/ITC_Coffee_4th_Report_20210930_web_pages.pdf#page=196",
+    "page_label": "Chapter 5, p. 170",
+    "license": "ITC permits short extracts with attribution; corpus contains an original summary, not the book text."
+  },
+  {
+    "id": "fao-arabica-manual",
+    "title": "Arabica Coffee Manual for Lao PDR, Chapter 6: Harvesting and Processing",
+    "author": "Food and Agriculture Organization of the United Nations (FAO)",
+    "year": "n.d.",
+    "publisher": "FAO",
+    "url": "https://www.fao.org/4/ae939e/ae939e08.htm",
+    "page_label": "Chapter 6 (web page)",
+    "license": "Original summary with link to source; source page does not state an open reuse license."
+  },
+  {
+    "id": "genovese-brewing-review-2025",
+    "title": "The Impact of Brewing Methods on the Quality of a Cup of Coffee",
+    "author": "Alessandro Genovese, Nicola Caporaso, Antonietta Baiano",
+    "year": "2025",
+    "publisher": "Beverages, 11(5), 125; MDPI",
+    "url": "https://doi.org/10.3390/beverages11050125",
+    "page_label": "Review article",
+    "license": "CC BY 4.0; corpus contains an attributed summary."
+  },
+  {
+    "id": "schmieder-espresso-2023",
+    "title": "Influence of Flow Rate, Particle Size, and Temperature on Espresso Extraction Kinetics",
+    "author": "Benedikt K. L. Schmieder, Verena B. Pannusch, Lara Vannieuwenhuyse, Heiko Briesen, Mirjana Minceva",
+    "year": "2023",
+    "publisher": "Foods, 12(15), 2871; MDPI",
+    "url": "https://doi.org/10.3390/foods12152871",
+    "page_label": "Research article",
+    "license": "CC BY 4.0; corpus contains an attributed summary."
+  },
+  {
+    "id": "smrke-storage-2022",
+    "title": "Effects of Different Coffee Storage Methods on Coffee Freshness after Opening of Packages",
+    "author": "Samo Smrke, Jan Adam, Samuel Mühlemann, Ingo Lantz, Chahan Yeretzian",
+    "year": "2022",
+    "publisher": "Food Packaging and Shelf Life, 33, 100893; Elsevier / ZHAW",
+    "url": "https://doi.org/10.1016/j.fpsl.2022.100893",
+    "page_label": "Peer-reviewed research article",
+    "license": "CC BY 4.0; corpus contains an attributed summary."
+  },
+  {
+    "id": "codex-coffee-safety-2009",
+    "title": "Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee (CXC 69-2009)",
+    "author": "Codex Alimentarius Commission, FAO/WHO",
+    "year": "2009",
+    "publisher": "FAO/WHO Codex Alimentarius",
+    "url": "https://workspace.fao.org/sites/codex/Standards/CXC%2069-2009/CXC_069e.pdf#page=7",
+    "page_label": "Section 4, p. 7",
+    "license": "FAO/WHO standard; corpus contains an attributed summary, not a reproduced copy."
+  },
+  {
+    "id": "extraction-review-2020",
+    "title": "Coffee extraction: A review of parameters and their influence on the physicochemical characteristics and flavour of coffee brews",
+    "author": "Nancy Cordoba, Mario Fernandez-Alduenda, Fabian L. Moreno, Yolanda Ruiz",
+    "year": "2020",
+    "publisher": "Trends in Food Science & Technology, 101, 45–60; Elsevier",
+    "url": "https://doi.org/10.1016/j.tifs.2019.12.004",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal; tautan menuju halaman penerbit."
+  },
+  {
+    "id": "sca-brewing-chart-2026",
+    "title": "Towards a New Brewing Chart",
+    "author": "Specialty Coffee Association",
+    "year": "2026",
+    "publisher": "Specialty Coffee Association",
+    "url": "https://sca.coffee/sca-news/25/issue-13/towards-a-new-brewing-chart-xpj8t",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal dari artikel SCA."
+  },
+  {
+    "id": "sca-temperature-2026",
+    "title": "How Hot is Hot Enough? Brew Temperature, Sensory Profile, and Consumer Acceptance of Brewed Coffee",
+    "author": "Specialty Coffee Association",
+    "year": "2026",
+    "publisher": "Specialty Coffee Association",
+    "url": "https://sca.coffee/sca-news/25/issue-15/how-hot-is-hot-enough-brew-temperature-sensory-profile-and-consumer-acceptance-of-brewed-coffee-5dj5b",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal dari artikel SCA."
+  },
+  {
+    "id": "wcr-breeding",
+    "title": "Why breeding?",
+    "author": "World Coffee Research",
+    "year": "n.d.",
+    "publisher": "World Coffee Research",
+    "url": "https://worldcoffeeresearch.org/programs/why-breeding",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal dari halaman WCR; cek ketentuan situs."
+  },
+  {
+    "id": "grinding-nature-2016",
+    "title": "The effect of bean origin and temperature on grinding roasted coffee",
+    "author": "Erol Uman, Maxwell Colonna-Dashwood, Lesley Colonna-Dashwood, Matthew Perger, Christian Klatt, Stephen Leighton, Brian Miller, Keith T. Butler, Brent C. Melot, Rory W. Speirs, Christopher H. Hendon",
+    "year": "2016",
+    "publisher": "Scientific Reports, Nature",
+    "url": "https://www.nature.com/articles/srep24483",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal dengan tautan artikel."
+  },
+  {
+    "id": "sca-pourover-guide",
+    "title": "SCAA Best Practice Guidelines for Brewing with a Two Cup Pour Over Brewer",
+    "author": "Specialty Coffee Association of America",
+    "year": "n.d.",
+    "publisher": "Specialty Coffee Association",
+    "url": "https://sca.coffee/s/best-practices-two-cup-pour-over-brewer.pdf",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal dari panduan teknis; cek ketentuan SCA."
+  },
+  {
+    "id": "seninde-coffee-flavor-2020",
+    "title": "Coffee Flavor: A Review",
+    "author": "Denis Richard Seninde and Edgar Chambers IV",
+    "year": "2020",
+    "publisher": "Beverages, 6(3), 44; MDPI",
+    "url": "https://doi.org/10.3390/beverages6030044",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "CC BY 4.0; ringkasan orisinal."
+  },
+  {
+    "id": "fermentation-process-review-2023",
+    "title": "Coffee Fermentation Process: A Review",
+    "author": "Ludmilla Janne Carvalho Ferreira et al.",
+    "year": "2023",
+    "publisher": "Food Research International, 169, 112793",
+    "url": "https://doi.org/10.1016/j.foodres.2023.112793",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-fermentation-microbes-2025",
+    "title": "Microbial Characteristics and Functions in Coffee Fermentation: A Review",
+    "author": "Xiaojing Shen et al.",
+    "year": "2025",
+    "publisher": "Fermentation, 11(1), 5; MDPI",
+    "url": "https://doi.org/10.3390/fermentation11010005",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-fermentation-challenges-2024",
+    "title": "Challenges in Coffee Fermentation Technologies: Bibliometric Analysis and Critical Review",
+    "author": "Valeria Hurtado Cortés et al.",
+    "year": "2024",
+    "publisher": "Journal of Food Science and Technology, 61, 2223–2234",
+    "url": "https://doi.org/10.1007/s13197-024-06054-5",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-leaf-rust-kenya-2021",
+    "title": "Coffee Leaf Rust (Hemileia vastatrix) in Kenya — A Review",
+    "author": "Elijah Gichuru, Getrude Alwora, James Gimase and Cecilia Kathurima",
+    "year": "2021",
+    "publisher": "Agronomy, 11(12), 2590; MDPI",
+    "url": "https://doi.org/10.3390/agronomy11122590",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "organic-coffee-rust-2021",
+    "title": "Strategies for Coffee Leaf Rust Management in Organic Crop Systems",
+    "author": "Mário L. V. de Resende et al.",
+    "year": "2021",
+    "publisher": "Agronomy, 11(9), 1865; MDPI",
+    "url": "https://doi.org/10.3390/agronomy11091865",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-flavor-review-2020",
+    "title": "Coffee Flavor: A Review",
+    "author": "Denis Richard Seninde and Edgar Chambers IV",
+    "year": "2020",
+    "publisher": "Beverages, 6(3), 44; MDPI",
+    "url": "https://doi.org/10.3390/beverages6030044",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "cold-brew-grind-time-2019",
+    "title": "Effect of Grinding, Extraction Time and Type of Coffee on the Physicochemical and Flavour Characteristics of Cold Brew Coffee",
+    "author": "Nancy Cordoba, Laura Pataquiva, Coralia Osorio, Fabian Leonardo Moreno Moreno and Ruth Yolanda Ruiz",
+    "year": "2019",
+    "publisher": "Scientific Reports, 9, 8440; Nature Portfolio",
+    "url": "https://doi.org/10.1038/s41598-019-44886-w",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "agroforestry-climate-brazil-2020",
+    "title": "Agroforestry Systems Can Mitigate Climate Impacts on Coffee Production in Brazil",
+    "author": "L. C. Gomes et al.",
+    "year": "2020",
+    "publisher": "Agriculture, Ecosystems & Environment, 294, 106858",
+    "url": "https://doi.org/10.1016/j.agee.2020.106858",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-agroforestry-meta-2022",
+    "title": "Biophysical Drivers of Yield Gaps and Ecosystem Services in Coffee Agroforestry",
+    "author": "Pierre Mokondoko, Veronique Sophie Avila-Foucat and J. Mauricio Galeana-Pizaña",
+    "year": "2022",
+    "publisher": "Agriculture, Ecosystems & Environment, 335, 108024",
+    "url": "https://doi.org/10.1016/j.agee.2022.108024",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "roasting-acrylamide-review-2022",
+    "title": "Acrylamide in Coffee: What Is Known and What Still Needs to Be Explored",
+    "author": "Giulia Strocchi et al.",
+    "year": "2022",
+    "publisher": "Food Chemistry, 393, 133406",
+    "url": "https://doi.org/10.1016/j.foodchem.2022.133406",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-berry-green-bean-chemistry-2021",
+    "title": "Coffee Berry and Green Bean Chemistry: Opportunities for Improving Cup Quality and Crop Circularity",
+    "author": "Robert D. Hall, Fabio Trevisan and Ric C. H. de Vos",
+    "year": "2022",
+    "publisher": "Food Research International, 151, 110825; Elsevier",
+    "url": "https://doi.org/10.1016/j.foodres.2021.110825",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-biodiversity-ethiopia-2022",
+    "title": "Plant Biodiversity Declines with Increasing Coffee Yield in Ethiopia’s Coffee Agroforests",
+    "author": "Authors of Journal of Applied Ecology article",
+    "year": "2022",
+    "publisher": "Journal of Applied Ecology",
+    "url": "https://doi.org/10.1111/1365-2664.14130",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-shade-tree-diversity-2018",
+    "title": "Shade Tree Diversity Enhances Coffee Production and Quality in Agroforestry Systems in the Western Ghats",
+    "author": "Maike Nesper, Christoph Kueffer, Smitha Krishnan, Cheppudira G. Kushalappa and Jaboury Ghazoul",
+    "year": "2017",
+    "publisher": "Agriculture, Ecosystems & Environment, 247, 172–181",
+    "url": "https://doi.org/10.1016/j.agee.2017.06.024",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "peru-coffee-agroforestry-2020",
+    "title": "Benefits for Multiple Ecosystem Services in Peruvian Coffee Agroforestry Systems without Reducing Yield",
+    "author": "Rosalien E. Jezeer, Maria J. Santos, Pita A. Verweij, René G. A. Boot and Yann Clough",
+    "year": "2019",
+    "publisher": "Ecosystem Services, 40, 101033",
+    "url": "https://doi.org/10.1016/j.ecoser.2019.101033",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-roasting-defects-2018",
+    "title": "Common Roasting Defects in Coffee: Aroma Composition, Sensory Characterization and Consumer Perception",
+    "author": "Davide Giacalone, Tina Kreuzfeldt Degn, Ni Yang, Chujiao Liu, Ian Fisk and Morten Münchow",
+    "year": "2019",
+    "publisher": "Food Quality and Preference, 71, 463–474",
+    "url": "https://doi.org/10.1016/j.foodqual.2018.03.009",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "roast-degree-time-sensory-2020",
+    "title": "The Effect of Roast Development Time Modulations on the Sensory Profile and Chemical Composition of the Coffee Brew",
+    "author": "Jesper Alstrup, Mikael Agerlin Petersen, Flemming Hofmann Larsen and Morten Münchow",
+    "year": "2020",
+    "publisher": "Beverages, 6(4), 70; MDPI",
+    "url": "https://doi.org/10.3390/beverages6040070",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-fermentation-quality-2024",
+    "title": "Coffee Fermentation as a Tool for Quality Improvement: An Integrative Review and Bibliometric Analysis",
+    "author": "S. A. Silva, L. de Oliveira, J. de Lucena and co-authors",
+    "year": "2024",
+    "publisher": "International Journal of Food Science and Technology, 59(9), 5912–5925",
+    "url": "https://doi.org/10.1111/ijfs.17381",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-fermentation-sensory-2023",
+    "title": "Relationship Between Sensory and Microbial Profiles of Fermented Coffee",
+    "author": "Authors of Food Chemistry: X article",
+    "year": "2023",
+    "publisher": "Food Chemistry: X, 18, 100259",
+    "url": "https://doi.org/10.1016/j.fochx.2023.100259",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-drying-review-2026",
+    "title": "Advances in Coffee Drying: A Comprehensive Review of Traditional, Solar, Mechanical, Hybrid, and Emerging Methods",
+    "author": "Authors of Foods review article",
+    "year": "2026",
+    "publisher": "Foods, 15(10), 1737; MDPI",
+    "url": "https://doi.org/10.3390/foods15101737",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-agroforestry-climate-meta-2025",
+    "title": "Mitigating Climate Risks in Coffee Production through Agroforestry: Global Evidence",
+    "author": "Authors of Frontiers in Climate review article",
+    "year": "2025",
+    "publisher": "Frontiers in Climate, 7; systematic review",
+    "url": "https://doi.org/10.3389/fclim.2025.1699037",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  },
+  {
+    "id": "coffee-flavor-roast-chemistry-2017",
+    "title": "The Chemistry of Roasting: Decoding Flavor Formation",
+    "author": "L. Poisson, I. Blank, A. Dunkel and T. Hofmann",
+    "year": "2017",
+    "publisher": "The Craft and Science of Coffee, Elsevier",
+    "url": "https://doi.org/10.1016/B978-0-12-803520-7.00012-8",
+    "page_label": "Ringkasan topik; lihat sumber tertaut",
+    "license": "Ringkasan orisinal beratribusi; tautkan ke penerbit. Periksa ketentuan penggunaan sumber asli."
+  }
+]

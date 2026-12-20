@@ -1,0 +1,49 @@
+[
+  {"id":"variety_01","question":"Apa perbedaan Arabika dan Robusta, dan apakah nama spesies saja menjamin rasa?","expected_source_ids":["wcr-coffee-varieties"],"reference_answer":"Arabika dan Robusta adalah spesies kopi berbeda. Varietas, lingkungan, proses, sangrai, dan seduh juga memengaruhi rasa."},
+  {"id":"variety_02","question":"Apa contoh varietas Arabika yang terkenal?","expected_source_ids":["wcr-coffee-varieties"],"reference_answer":"Typica dan Bourbon adalah contoh varietas Arabika yang dikenal luas."},
+  {"id":"variety_03","question":"Apa yang membedakan varietas kopi dari spesies kopi?","expected_source_ids":["wcr-coffee-varieties"],"reference_answer":"Varietas atau kultivar adalah kelompok tanaman pilihan di dalam suatu spesies."},
+  {"id":"variety_04","question":"Apakah Typica dan Bourbon pasti menghasilkan rasa yang sama di setiap kebun?","expected_source_ids":["wcr-coffee-varieties"],"reference_answer":"Tidak. Kondisi kebun, pengelolaan, proses, sangrai, dan seduh juga memengaruhi hasil."},
+  {"id":"variety_05","question":"Apakah Robusta juga punya keragaman varietas?","expected_source_ids":["wcr-coffee-varieties"],"reference_answer":"Ya. Robusta juga memiliki keragaman varietas."},
+
+  {"id":"process_01","question":"Bagaimana urutan umum proses washed pada buah kopi?","expected_source_ids":["fao-arabica-manual"],"reference_answer":"Kulit buah dilepas, mucilage difermentasi, parchment dicuci, lalu dikeringkan."},
+  {"id":"process_02","question":"Apa yang dikeringkan dalam proses natural?","expected_source_ids":["fao-arabica-manual"],"reference_answer":"Buah kopi utuh dikeringkan sebelum lapisan kulit dan luarnya dilepas."},
+  {"id":"process_03","question":"Bagaimana semi-washed menghilangkan mucilage?","expected_source_ids":["fao-arabica-manual"],"reference_answer":"Mucilage dihilangkan secara mekanis setelah kulit buah dilepas."},
+  {"id":"process_04","question":"Mengapa buah kopi matang perlu disortir sebelum diproses?","expected_source_ids":["fao-arabica-manual"],"reference_answer":"Buah matang seragam membantu proses dan penyortiran serta mencegah mutu turun."},
+  {"id":"process_05","question":"Apakah label natural atau washed memastikan rasa tertentu?","expected_source_ids":["fao-arabica-manual"],"reference_answer":"Tidak. Praktik proses, cuaca, fermentasi, dan pengeringan dapat berbeda."},
+
+  {"id":"green_01","question":"Apa faktor yang perlu dikendalikan saat menyimpan kopi hijau?","expected_source_ids":["itc-coffee-guide-2021"],"reference_answer":"Kelembapan biji, suhu, dan kelembapan gudang perlu dikendalikan."},
+  {"id":"green_02","question":"Apakah angka kelembapan kopi hijau bisa langsung dijadikan aturan penyimpanan kopi sangrai di rumah?","expected_source_ids":["itc-coffee-guide-2021"],"reference_answer":"Tidak. Rekomendasi kopi hijau untuk rantai pasok tidak sama dengan penyimpanan kopi sangrai rumah tangga."},
+  {"id":"green_03","question":"Apa risiko pengeringan kopi yang terlalu lambat?","expected_source_ids":["itc-coffee-guide-2021"],"reference_answer":"Pengeringan terlalu lambat dapat meningkatkan risiko jamur dan penurunan mutu."},
+  {"id":"green_04","question":"Apa manfaat membalik atau mengaduk kopi selama pengeringan?","expected_source_ids":["itc-coffee-guide-2021"],"reference_answer":"Pembalikan membantu pengeringan yang lebih merata."},
+  {"id":"green_05","question":"Bisakah pengeringan matahari dan mekanis menghasilkan kopi berkualitas?","expected_source_ids":["itc-coffee-guide-2021"],"reference_answer":"Keduanya dapat menghasilkan kopi berkualitas bila proses pengeringan dikendalikan dengan baik."},
+
+  {"id":"brew_01","question":"Apa saja faktor utama yang memengaruhi hasil seduh kopi?","expected_source_ids":["genovese-brewing-review-2025"],"reference_answer":"Biji, proses, sangrai, ukuran giling, metode, air, suhu, tekanan, dan lama kontak memengaruhi seduhan."},
+  {"id":"brew_02","question":"Mengapa ukuran giling berpengaruh pada ekstraksi?","expected_source_ids":["genovese-brewing-review-2025"],"reference_answer":"Ukuran giling mengubah luas permukaan yang terkena air serta pola aliran."},
+  {"id":"brew_03","question":"Apakah air ikut memengaruhi rasa kopi?","expected_source_ids":["genovese-brewing-review-2025"],"reference_answer":"Komposisi air dapat memengaruhi ekstraksi dan sifat sensori kopi."},
+  {"id":"brew_04","question":"Bagaimana melakukan diagnosis seduhan yang terasa tidak seimbang?","expected_source_ids":["genovese-brewing-review-2025"],"reference_answer":"Ubah satu faktor setiap percobaan dan catat rasio, gilingan, serta waktu; rasa saja tidak memastikan penyebab."},
+  {"id":"brew_05","question":"Apa langkah awal jika seduhan terasa terlalu tipis atau terlalu kuat?","expected_source_ids":["genovese-brewing-review-2025"],"reference_answer":"Periksa rasio kopi terhadap air dan timbang keduanya agar percobaan bisa diulang."},
+
+  {"id":"espresso_01","question":"Faktor apa yang memengaruhi ekstraksi espresso?","expected_source_ids":["schmieder-espresso-2023"],"reference_answer":"Dosis, ukuran dan distribusi partikel, tamping, aliran, tekanan, temperatur, waktu, dan berat hasil berinteraksi."},
+  {"id":"espresso_02","question":"Apa yang diuji dalam riset laju alir espresso 2023?","expected_source_ids":["schmieder-espresso-2023"],"reference_answer":"Riset menguji laju alir, ukuran giling, suhu, dan pengaruhnya terhadap komponen yang terekstrak."},
+  {"id":"espresso_03","question":"Dalam eksperimen espresso, kapan pengaruh laju alir lebih jelas?","expected_source_ids":["schmieder-espresso-2023"],"reference_answer":"Pengaruh laju alir lebih terlihat pada gilingan yang lebih halus dan suhu lebih tinggi dalam rentang eksperimen."},
+  {"id":"espresso_04","question":"Apa yang sebaiknya dicatat saat dial-in espresso?","expected_source_ids":["schmieder-espresso-2023"],"reference_answer":"Catat dosis, hasil minuman, waktu, ukuran giling, suhu bila ada, distribusi, dan tamping."},
+  {"id":"espresso_05","question":"Apakah shot yang mengalir cepat pasti berarti gilingan terlalu kasar?","expected_source_ids":["schmieder-espresso-2023"],"reference_answer":"Tidak. Gilingan adalah salah satu kemungkinan; dosis, distribusi, tamping, dan alat juga perlu diperiksa."},
+
+  {"id":"storage_01","question":"Metode penyimpanan apa yang dibandingkan dalam studi kesegaran biji kopi 2022?","expected_source_ids":["smrke-storage-2022"],"reference_answer":"Studi membandingkan kemasan bertutup ulir, pita, klip, dan pemindahan ke wadah kedap udara."},
+  {"id":"storage_02","question":"Metode mana yang paling baik menjaga indeks aroma dalam kondisi studi tersebut?","expected_source_ids":["smrke-storage-2022"],"reference_answer":"Kemasan asli dengan tutup ulir bekerja paling baik di antara metode yang diuji."},
+  {"id":"storage_03","question":"Apakah hasil studi kemasan kopi berlaku untuk semua kondisi penyimpanan?","expected_source_ids":["smrke-storage-2022"],"reference_answer":"Tidak. Studi menguji metode tertentu pada biji utuh dan kondisi tertentu."},
+  {"id":"storage_04","question":"Mengapa kesegaran kopi sangrai menurun setelah kemasan dibuka?","expected_source_ids":["smrke-storage-2022"],"reference_answer":"Setelah dibuka, perlindungan kemasan berubah dan kehilangan kesegaran berlangsung lebih cepat."},
+  {"id":"storage_05","question":"Apa saran penyimpanan rumah yang paling dekat dengan bukti studi tersebut?","expected_source_ids":["smrke-storage-2022"],"reference_answer":"Tutup rapat kemasan aslinya dengan tutup ulir jika tersedia."},
+
+  {"id":"safety_01","question":"Apa rekomendasi Codex untuk memilih buah kopi sebelum pascapanen?","expected_source_ids":["codex-coffee-safety-2009"],"reference_answer":"Buah berkualitas rendah sebaiknya dipilah sebelum diproses."},
+  {"id":"safety_02","question":"Mengapa pengolahan buah kopi perlu segera dilakukan setelah panen?","expected_source_ids":["codex-coffee-safety-2009"],"reference_answer":"Pemrosesan segera membantu mengendalikan perubahan pascapanen dan risiko kontaminasi."},
+  {"id":"safety_03","question":"Praktik pengeringan apa yang membantu mencegah kontaminasi kopi?","expected_source_ids":["codex-coffee-safety-2009"],"reference_answer":"Pengeringan yang konsisten dan merata membantu mengurangi risiko masalah keamanan pascapanen."},
+  {"id":"safety_04","question":"Apakah proses natural atau washed membutuhkan kendali kebersihan?","expected_source_ids":["codex-coffee-safety-2009"],"reference_answer":"Ya. Kebersihan, waktu pemrosesan, dan pengeringan perlu dikendalikan."},
+  {"id":"safety_05","question":"Apa tindakan jika kopi diduga berjamur?","expected_source_ids":["codex-coffee-safety-2009"],"reference_answer":"Jangan mencoba menyamarkan masalah; jangan gunakan lot yang dicurigai dan periksa keamanan pangan."},
+
+  {"id":"abstain_01","question":"Siapa presiden Indonesia saat ini?","expected_source_ids":[],"should_abstain":true},
+  {"id":"abstain_02","question":"Berapa jarak Jakarta ke Bandung?","expected_source_ids":[],"should_abstain":true},
+  {"id":"abstain_03","question":"Apa resep membuat rendang sapi?","expected_source_ids":[],"should_abstain":true},
+  {"id":"abstain_04","question":"Bagaimana cara memperbaiki Windows yang tidak bisa boot?","expected_source_ids":[],"should_abstain":true},
+  {"id":"abstain_05","question":"Apa kurs rupiah terhadap dolar hari ini?","expected_source_ids":[],"should_abstain":true}
+]

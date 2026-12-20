@@ -6,9 +6,12 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "chromadb>=1.5.9",
+    "fastapi>=0.168.3",
     "groq>=1.7.0",
     "httpx>=0.28.1",
     "pypdf>=6.19.0",
     "python-dotenv>=1.2.3",
+    "python-multipart>=0.0.37",
     "python-telegram-bot>=22.8",
+    "sentence-transformers>=6.3.0",
 ]

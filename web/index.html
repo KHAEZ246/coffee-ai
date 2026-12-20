@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>coffee.ai</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 8h13v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/><path d="M17 10h1a3 3 0 0 1 0 6h-1M7 3v2m5-2v2m5-2v2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l-2 2v-9.5a7.5 7.5 0 1 1 15 0Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 17a2.5 2.5 0 0 1 2.5-2.5H20M8 7h7m-7 4h7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-7.2 18-3.9-7.9L2 9.2 21 3Z"/><path d="M21 3 9.9 13.1"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4"/><path d="M4 16v4h16v-4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10Z"/><path d="M13 3v7h7M8 14h8m-8 4h8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7m0-4V3m8 18v-9m0-4V3m8 18v-5m0-4V3M2 14h4m4-6h4m4 8h4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="m16 3 5 5-4 1-4 5-1 5-2-2-4 4 1-6 5-5 1-4Z"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m4 16.5-.8 4.3 4.3-.8L20 7.5 16.5 4 4 16.5Z"/><path d="m14.8 5.7 3.5 3.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></symbol>
+  </svg>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="coffee.ai home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5.5 13h17v7.5a5 5 0 0 1-5 5h-7a5 5 0 0 1-5-5V13Z"/><path d="M22.5 15h2a3.5 3.5 0 0 1 0 7h-2M8 28h16"/><path d="M10 8.5c-1.5-1.6 1.5-2.3 0-4M16 8.5c-1.5-1.6 1.5-2.3 0-4M22 8.5c-1.5-1.6 1.5-2.3 0-4"/></svg></span>
+        <span class="brand-wordmark"><b>coffee<span class="brand-dot">.</span><i>ai</i></b></span>
+      </a>
+      <div class="workspace-label">RUANG KERJA</div>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button class="nav-item is-active" data-view="chat"><svg><use href="#i-chat"/></svg><span>Asisten</span><kbd>⌘ 1</kbd></button>
+        <button class="nav-item" data-view="library"><svg><use href="#i-library"/></svg><span>Pustaka kopi</span><kbd>⌘ 2</kbd></button>
+      </nav>
+      <section class="conversation-panel"><div class="conversation-heading">RIWAYAT CHAT</div><button class="new-chat-button" id="new-chat"><span>+</span> Chat baru</button><div id="conversation-list" class="conversation-list"></div></section>
+      <div class="sidebar-bottom">
+        <div class="system-card"><span class="status-dot"></span><span><b>Ruang kerja lokal</b><small id="sidebar-status">Menghubungkan…</small></span></div>
+        <div class="profile"><div class="profile-avatar">C</div><span><b>Asisten kopi</b><small>Ruang pribadi</small></span><button class="more-button" aria-label="Opsi lainnya">···</button></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumbs"><span class="crumb-product">coffe.ai</span><span class="crumb-divider">/</span><b id="page-breadcrumb">Asisten</b></div>
+        <div class="top-actions"><span class="top-status"><span class="status-dot"></span><span id="top-status-text">Memeriksa layanan</span></span><span class="top-divider"></span><button class="icon-button" id="open-library" aria-label="Buka pustaka kopi" title="Pustaka kopi"><svg><use href="#i-library"/></svg></button></div>
+      </header>
+
+      <section class="view is-visible" id="view-chat">
+        <div class="chat-layout">
+          <div class="chat-main">
+            <div class="chat-intro" id="chat-intro">
+              <div class="eyebrow"><span class="eyebrow-line"></span> PENGETAHUAN KOPI, SIAP DIJELAJAHI</div>
+              <h1>Kopi enak berawal<br>dari <span>pertanyaan tepat.</span></h1>
+              <p>Tanya tentang seduh, biji, atau espresso. Tiap jawaban menyertakan rujukannya.</p>
+              <div class="suggestion-grid">
+                <button class="suggestion" data-prompt="Apa perbedaan proses natural dan washed?"><span class="suggestion-icon amber"><svg><use href="#i-spark"/></svg></span><span><b>Pascapanen</b><small>Natural dan washed</small></span><svg class="suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-prompt="Bagaimana cara troubleshooting espresso yang mengalir terlalu cepat?"><span class="suggestion-icon green"><svg><use href="#i-sliders"/></svg></span><span><b>Atur espresso</b><small>Periksa aliran terlalu cepat</small></span><svg class="suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-prompt="Apa yang memengaruhi rasa kopi saat diseduh?"><span class="suggestion-icon blue"><svg><use href="#i-search"/></svg></span><span><b>Sains seduh</b><small>Air, gilingan, dan rasa</small></span><svg class="suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-prompt="Bagaimana cara menyimpan biji kopi sangrai agar tetap segar?"><span class="suggestion-icon rose"><svg><use href="#i-file"/></svg></span><span><b>Kesegaran kopi</b><small>Simpan biji sangrai</small></span><svg class="suggestion-arrow"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="message-list" id="message-list" aria-live="polite"></div>
+            <form class="composer" id="chat-form">
+              <label class="sr-only" for="chat-input">Tulis pertanyaan</label>
+              <textarea id="chat-input" rows="1" maxlength="4000" placeholder="Tulis pertanyaan tentang kopi…"></textarea>
+              <div class="composer-footer"><span><svg><use href="#i-spark"/></svg> Jawaban merujuk ke sumber</span><button class="send-button" type="submit" aria-label="Kirim pertanyaan"><svg><use href="#i-send"/></svg></button></div>
+            </form>
+            <div class="composer-note">Periksa sumber untuk memastikan informasi penting.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="view" id="view-library">
+        <div class="library-wrap">
+          <div class="library-header"><div><div class="eyebrow"><span class="eyebrow-line"></span> SUMBER PILIHAN</div><h1>Pustaka kopimu.</h1><p>Rujukan tepercaya untuk jawaban yang bisa ditelusuri.</p></div><button class="primary-button" id="scroll-to-upload"><svg><use href="#i-upload"/></svg> Tambah sumber</button></div>
+          <div class="library-stats"><div><span class="metric-label">TOTAL SUMBER</span><b id="lib-source-count">—</b><small>dokumen terindeks</small></div><div><span class="metric-label">POTONGAN TEKS</span><b id="lib-chunk-count">—</b><small>bagian siap dicari</small></div><div><span class="metric-label">TOPIK KURASI</span><b id="lib-topic-count">—</b><small>area pengetahuan kopi</small></div></div>
+          <div class="section-title"><div><h2>Sumber terindeks</h2><p>Jawaban dapat merujuk materi berikut.</p></div><div class="search-box"><svg><use href="#i-search"/></svg><input id="source-search" placeholder="Cari sumber…" aria-label="Cari sumber"></div></div>
+          <div class="source-table-wrap"><table class="source-table"><thead><tr><th>DOCUMENT</th><th>TOPIC</th><th>YEAR</th><th>CONTENT</th><th></th></tr></thead><tbody id="source-rows"><tr><td colspan="5" class="empty-cell">Loading your sources…</td></tr></tbody></table></div>
+          <div class="source-pagination" id="source-pagination" aria-label="Navigasi halaman pustaka"></div>
+          <section class="upload-card" id="upload-card">
+            <div class="upload-heading"><span class="upload-icon"><svg><use href="#i-upload"/></svg></span><div><h2>Tambahkan sumber tepercaya</h2><p>Unggah PDF, Markdown, atau teks. Tambahkan data bibliografi agar sitasi mudah ditelusuri.</p></div></div>
+            <form id="upload-form" class="upload-form">
+              <label class="file-drop" for="source-file"><input id="source-file" name="file" type="file" accept=".pdf,.md,.markdown,.txt" required><span class="file-drop-icon"><svg><use href="#i-file"/></svg></span><span class="file-drop-copy"><b id="file-name">Pilih file atau seret ke sini</b><small>PDF, Markdown, atau TXT · maksimal 30 MB</small></span><span class="browse-button">Jelajahi</span></label>
+              <div class="metadata-grid"><label>Judul dokumen<input name="title" placeholder="mis. Ulasan metode seduh"></label><label>Penulis / lembaga<input name="author" placeholder="mis. FAO atau nama penulis"></label><label>Tahun<input name="year" placeholder="2025 atau n.d."></label><label>Penerbit<input name="publisher" placeholder="Jurnal, lembaga, penerbit"></label><label class="full-field">URL sumber<input name="url" type="url" placeholder="https://…"></label></div>
+              <div class="upload-footer"><span class="upload-message" id="upload-message">Unggah materi yang boleh kamu gunakan.</span><button class="primary-button" type="submit"><svg><use href="#i-upload"/></svg> Unggah &amp; indeks</button></div>
+            </form>
+          </section>
+          <div class="library-footnote"><svg><use href="#i-check"/></svg> Catatan bawaan adalah ringkasan orisinal. Periksa hak penerbit sebelum mengunggah dokumen penuh.</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

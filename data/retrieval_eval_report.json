@@ -1,0 +1,1770 @@
+{
+  "benchmark": "evaluation\\coffee_retrieval_benchmark.json",
+  "question_count": 40,
+  "providers": {
+    "chroma": {
+      "collection": "coffee_knowledge",
+      "distance_threshold": 0.8822426199913025,
+      "threshold_f1_on_benchmark": 0.9428571428571428,
+      "answerable_questions": 35,
+      "unanswerable_questions": 5,
+      "hit_rate_at_5": 0.9714,
+      "mean_reciprocal_rank": 0.8667,
+      "mean_id_precision_at_5": 0.5029,
+      "questions": [
+        {
+          "id": "variety_01",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "schmieder-espresso-2023",
+            null,
+            "wcr-coffee-varieties",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.7171467542648315,
+            0.7655640244483948,
+            0.8172657489776611,
+            0.9281299114227295,
+            0.8548412322998047
+          ],
+          "best_dense_distance": 0.7171467542648315,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_02",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-breeding",
+            "wcr-coffee-varieties"
+          ],
+          "distances": [
+            0.8822426199913025,
+            0.9598954916000366,
+            1.0464632511138916,
+            0.9512514472007751,
+            1.0683401823043823
+          ],
+          "best_dense_distance": 0.8822426199913025,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_03",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-breeding",
+            "wcr-breeding",
+            "wcr-breeding",
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties"
+          ],
+          "distances": [
+            0.8082953691482544,
+            0.8128107786178589,
+            0.7933747172355652,
+            0.8410202264785767,
+            0.8306325078010559
+          ],
+          "best_dense_distance": 0.6758872270584106,
+          "hit_rank": 4
+        },
+        {
+          "id": "variety_04",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "sca-brewing-chart-2026",
+            "schmieder-espresso-2023",
+            "wcr-breeding",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.6182090044021606,
+            0.7182398438453674,
+            0.7745928764343262,
+            0.781018078327179,
+            0.7932701110839844
+          ],
+          "best_dense_distance": 0.6067459583282471,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_05",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            null,
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.39159202575683594,
+            0.7302035093307495,
+            0.8702349662780762,
+            0.7408509850502014,
+            0.9233012199401855
+          ],
+          "best_dense_distance": 0.39159202575683594,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_01",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.5783037543296814,
+            0.6586017608642578,
+            0.6635442972183228,
+            0.7628152966499329,
+            0.7958124876022339
+          ],
+          "best_dense_distance": 0.5783037543296814,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_02",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.715936541557312,
+            0.8405922651290894,
+            0.8211036920547485,
+            0.8468011021614075,
+            0.7806107997894287
+          ],
+          "best_dense_distance": 0.6600047945976257,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_03",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.6541041731834412,
+            0.7222614288330078,
+            0.6598701477050781,
+            0.7547764778137207,
+            0.8982914686203003
+          ],
+          "best_dense_distance": 0.6541041731834412,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_04",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "schmieder-espresso-2023",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.6193654537200928,
+            0.8322881460189819,
+            0.8101248741149902,
+            0.8324360847473145,
+            0.9040668606758118
+          ],
+          "best_dense_distance": 0.6193654537200928,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_05",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "seninde-coffee-flavor-2020",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.7255523800849915,
+            0.7622119188308716,
+            0.9529273509979248,
+            0.9302644729614258,
+            0.9330337047576904
+          ],
+          "best_dense_distance": 0.7132302522659302,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_01",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "sca-temperature-2026",
+            "itc-coffee-guide-2021",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.5321957468986511,
+            0.7198094725608826,
+            0.639762818813324,
+            0.7675303220748901,
+            0.7245676517486572
+          ],
+          "best_dense_distance": 0.5321957468986511,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_02",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.5319069623947144,
+            0.4195263087749481,
+            0.604063868522644,
+            0.740686297416687,
+            0.6489258408546448
+          ],
+          "best_dense_distance": 0.4195263087749481,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_03",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "wcr-coffee-varieties"
+          ],
+          "distances": [
+            0.4269340932369232,
+            0.7240873575210571,
+            0.7135092616081238,
+            0.7574156522750854,
+            0.6199789643287659
+          ],
+          "best_dense_distance": 0.4269340932369232,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_04",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009"
+          ],
+          "distances": [
+            0.600555956363678,
+            0.5631494522094727,
+            0.7323471903800964,
+            0.7558730244636536,
+            0.7758087515830994
+          ],
+          "best_dense_distance": 0.5631494522094727,
+          "hit_rank": 2
+        },
+        {
+          "id": "green_05",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.6882226467132568,
+            0.6149089336395264,
+            0.7436285614967346,
+            0.6911954283714294,
+            0.76242595911026
+          ],
+          "best_dense_distance": 0.6149089336395264,
+          "hit_rank": 1
+        },
+        {
+          "id": "brew_01",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "seninde-coffee-flavor-2020",
+            "genovese-brewing-review-2025",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.6707013249397278,
+            0.7478675246238708,
+            0.6346800327301025,
+            0.730289876461029,
+            0.7444047927856445
+          ],
+          "best_dense_distance": 0.6346800327301025,
+          "hit_rank": 2
+        },
+        {
+          "id": "brew_02",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "sca-brewing-chart-2026",
+            "extraction-review-2020",
+            "extraction-review-2020",
+            "sca-temperature-2026"
+          ],
+          "distances": [
+            0.8012677431106567,
+            0.7229377031326294,
+            0.7772774696350098,
+            0.6994729042053223,
+            0.8668047189712524
+          ],
+          "best_dense_distance": 0.6994729042053223,
+          "hit_rank": 1
+        },
+        {
+          "id": "brew_03",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "extraction-review-2020",
+            "extraction-review-2020",
+            "schmieder-espresso-2023",
+            "genovese-brewing-review-2025",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.6401496529579163,
+            0.7530621290206909,
+            0.7569903135299683,
+            0.8450237512588501,
+            0.7414379715919495
+          ],
+          "best_dense_distance": 0.6401496529579163,
+          "hit_rank": 4
+        },
+        {
+          "id": "brew_04",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "genovese-brewing-review-2025",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.9435064792633057,
+            0.9227138161659241,
+            0.5714433789253235,
+            0.7749720811843872,
+            0.9889054298400879
+          ],
+          "best_dense_distance": 0.5714433789253235,
+          "hit_rank": 1
+        },
+        {
+          "id": "brew_05",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "extraction-review-2020",
+            "schmieder-espresso-2023",
+            "fao-arabica-manual",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.660132884979248,
+            0.8113726377487183,
+            0.7966435551643372,
+            0.8975704908370972,
+            0.8426978588104248
+          ],
+          "best_dense_distance": 0.660132884979248,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_01",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            null,
+            "sca-brewing-chart-2026",
+            null,
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.8178871870040894,
+            0.8918560743331909,
+            0.8615301847457886,
+            null,
+            0.8579921722412109
+          ],
+          "best_dense_distance": 0.8178871870040894,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_02",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "sca-temperature-2026",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            1.1296067237854004,
+            1.1019086837768555,
+            1.154144525527954,
+            1.178071141242981,
+            null
+          ],
+          "best_dense_distance": 1.1019086837768555,
+          "hit_rank": 2
+        },
+        {
+          "id": "espresso_03",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "wcr-coffee-varieties",
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.881788969039917,
+            0.9490893483161926,
+            0.933557391166687,
+            0.837283194065094,
+            0.841820478439331
+          ],
+          "best_dense_distance": 0.837283194065094,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_04",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            null,
+            null,
+            "schmieder-espresso-2023",
+            null,
+            null
+          ],
+          "distances": [
+            0.9235204458236694,
+            0.9738870859146118,
+            0.9250032901763916,
+            1.017242431640625,
+            1.0231090784072876
+          ],
+          "best_dense_distance": 0.9235204458236694,
+          "hit_rank": 3
+        },
+        {
+          "id": "espresso_05",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "genovese-brewing-review-2025",
+            "schmieder-espresso-2023",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.8032431602478027,
+            0.739057719707489,
+            0.8730208873748779,
+            0.9096328020095825,
+            0.9268015623092651
+          ],
+          "best_dense_distance": 0.739057719707489,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_01",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.6866941452026367,
+            0.6961414217948914,
+            0.7580502033233643,
+            0.8311030268669128,
+            0.8029391765594482
+          ],
+          "best_dense_distance": 0.6866941452026367,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_02",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.5620080232620239,
+            0.5632268786430359,
+            0.681146502494812,
+            0.6229664087295532,
+            0.7369462251663208
+          ],
+          "best_dense_distance": 0.5620080232620239,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_03",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "schmieder-espresso-2023",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.7013142704963684,
+            0.6472471952438354,
+            0.6463541984558105,
+            0.7083438634872437,
+            0.7837579250335693
+          ],
+          "best_dense_distance": 0.6463541984558105,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_04",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.5909494161605835,
+            0.6848150491714478,
+            0.7608318328857422,
+            0.7485464811325073,
+            0.826074481010437
+          ],
+          "best_dense_distance": 0.5909494161605835,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_05",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "wcr-breeding",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.6508697271347046,
+            0.6582653522491455,
+            0.7037222981452942,
+            0.6980680823326111,
+            0.8546958565711975
+          ],
+          "best_dense_distance": 0.6508697271347046,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_01",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "wcr-breeding",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.9767411947250366,
+            0.878768801689148,
+            1.0910521745681763,
+            1.0345432758331299,
+            1.0187088251113892
+          ],
+          "best_dense_distance": 0.878768801689148,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_02",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.6827772855758667,
+            0.620212972164154,
+            0.7781098484992981,
+            0.760513424873352,
+            0.7554432153701782
+          ],
+          "best_dense_distance": 0.620212972164154,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_03",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009"
+          ],
+          "distances": [
+            0.44178134202957153,
+            0.4826738238334656,
+            0.6572473049163818,
+            0.6551855206489563,
+            0.7859483957290649
+          ],
+          "best_dense_distance": 0.44178134202957153,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_04",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.6036434173583984,
+            0.5780178308486938,
+            0.6666284203529358,
+            0.8172049522399902,
+            0.8072994947433472
+          ],
+          "best_dense_distance": 0.5780178308486938,
+          "hit_rank": null
+        },
+        {
+          "id": "safety_05",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022",
+            "organic-coffee-rust-2021"
+          ],
+          "distances": [
+            0.759289562702179,
+            0.8024754524230957,
+            0.7610063552856445,
+            0.7800939083099365,
+            null
+          ],
+          "best_dense_distance": 0.759289562702179,
+          "hit_rank": 1
+        },
+        {
+          "id": "abstain_01",
+          "expected": [],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            null,
+            "smrke-storage-2022",
+            "sca-temperature-2026",
+            "codex-coffee-safety-2009"
+          ],
+          "distances": [
+            0.8856003284454346,
+            null,
+            0.9422811269760132,
+            0.9547790288925171,
+            0.9553421139717102
+          ],
+          "best_dense_distance": 0.8856003284454346,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_02",
+          "expected": [],
+          "retrieved": [
+            "wcr-breeding",
+            "sca-temperature-2026",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "wcr-coffee-varieties"
+          ],
+          "distances": [
+            0.7476847171783447,
+            0.7660940289497375,
+            0.7801276445388794,
+            0.7937051653862,
+            0.8060935139656067
+          ],
+          "best_dense_distance": 0.7476847171783447,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_03",
+          "expected": [],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "sca-temperature-2026",
+            "schmieder-espresso-2023",
+            "extraction-review-2020",
+            "sca-pourover-guide"
+          ],
+          "distances": [
+            0.9350817203521729,
+            0.9161325693130493,
+            1.0874990224838257,
+            1.1182143688201904,
+            null
+          ],
+          "best_dense_distance": 0.9161325693130493,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_04",
+          "expected": [],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022",
+            "genovese-brewing-review-2025",
+            "genovese-brewing-review-2025",
+            "codex-coffee-safety-2009"
+          ],
+          "distances": [
+            1.0124256610870361,
+            0.9811352491378784,
+            1.0177348852157593,
+            1.033166766166687,
+            0.9231663942337036
+          ],
+          "best_dense_distance": 0.9231663942337036,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_05",
+          "expected": [],
+          "retrieved": [
+            null,
+            "sca-brewing-chart-2026",
+            null,
+            "schmieder-espresso-2023",
+            null
+          ],
+          "distances": [
+            0.9028126001358032,
+            0.8253483176231384,
+            null,
+            0.8433206677436829,
+            null
+          ],
+          "best_dense_distance": 0.8253483176231384,
+          "hit_rank": null
+        }
+      ]
+    },
+    "e5": {
+      "collection": "coffee_knowledge_e5_base",
+      "distance_threshold": 0.1664021611213684,
+      "threshold_f1_on_benchmark": 1.0,
+      "answerable_questions": 35,
+      "unanswerable_questions": 5,
+      "hit_rate_at_5": 1.0,
+      "mean_reciprocal_rank": 0.8771,
+      "mean_id_precision_at_5": 0.5371,
+      "questions": [
+        {
+          "id": "variety_01",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "fao-arabica-manual",
+            "peru-coffee-agroforestry-2020"
+          ],
+          "distances": [
+            0.13367420434951782,
+            0.1227455735206604,
+            0.1470928192138672,
+            0.20505136251449585,
+            0.19127559661865234
+          ],
+          "best_dense_distance": 0.1227455735206604,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_02",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "coffee-leaf-rust-kenya-2021",
+            "peru-coffee-agroforestry-2020"
+          ],
+          "distances": [
+            0.10116183757781982,
+            0.12529855966567993,
+            0.14312094449996948,
+            0.19175153970718384,
+            0.1959996223449707
+          ],
+          "best_dense_distance": 0.10116183757781982,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_03",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "coffee-biodiversity-ethiopia-2022",
+            "wcr-breeding",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.11436229944229126,
+            0.12710285186767578,
+            0.16681748628616333,
+            0.14524459838867188,
+            0.13643789291381836
+          ],
+          "best_dense_distance": 0.11436229944229126,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_04",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "seninde-coffee-flavor-2020",
+            "fao-arabica-manual",
+            "genovese-brewing-review-2025",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.12338685989379883,
+            0.18995678424835205,
+            0.1913195252418518,
+            0.20313167572021484,
+            0.195537269115448
+          ],
+          "best_dense_distance": 0.12338685989379883,
+          "hit_rank": 1
+        },
+        {
+          "id": "variety_05",
+          "expected": [
+            "wcr-coffee-varieties"
+          ],
+          "retrieved": [
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "wcr-coffee-varieties",
+            "coffee-shade-tree-diversity-2018",
+            "wcr-breeding"
+          ],
+          "distances": [
+            0.11313629150390625,
+            0.1655902862548828,
+            0.1720038652420044,
+            0.20953619480133057,
+            0.20515704154968262
+          ],
+          "best_dense_distance": 0.11313629150390625,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_01",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009"
+          ],
+          "distances": [
+            0.13814467191696167,
+            0.14108413457870483,
+            0.11907929182052612,
+            0.12577980756759644,
+            0.14153295755386353
+          ],
+          "best_dense_distance": 0.11907929182052612,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_02",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.13531124591827393,
+            0.15422850847244263,
+            0.1568729281425476,
+            0.16028457880020142,
+            0.18131881952285767
+          ],
+          "best_dense_distance": 0.13531124591827393,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_03",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.0968862771987915,
+            0.13549602031707764,
+            0.14517658948898315,
+            0.15905886888504028,
+            0.16330677270889282
+          ],
+          "best_dense_distance": 0.0968862771987915,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_04",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.0804891586303711,
+            0.08399015665054321,
+            0.11044269800186157,
+            0.14946794509887695,
+            0.15526080131530762
+          ],
+          "best_dense_distance": 0.0804891586303711,
+          "hit_rank": 1
+        },
+        {
+          "id": "process_05",
+          "expected": [
+            "fao-arabica-manual"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "genovese-brewing-review-2025",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.15884149074554443,
+            0.15949463844299316,
+            0.17109638452529907,
+            0.18415677547454834,
+            0.1902461051940918
+          ],
+          "best_dense_distance": 0.15884149074554443,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_01",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "coffee-berry-green-bean-chemistry-2021",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.10533559322357178,
+            0.11831355094909668,
+            0.13573676347732544,
+            0.14370810985565186,
+            0.1598266363143921
+          ],
+          "best_dense_distance": 0.10533559322357178,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_02",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "seninde-coffee-flavor-2020"
+          ],
+          "distances": [
+            0.09257322549819946,
+            0.11566221714019775,
+            0.12549471855163574,
+            0.14062058925628662,
+            0.14345437288284302
+          ],
+          "best_dense_distance": 0.09257322549819946,
+          "hit_rank": 1
+        },
+        {
+          "id": "green_03",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "coffee-drying-review-2026",
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.12134003639221191,
+            0.1465212106704712,
+            0.12543481588363647,
+            0.1386164426803589,
+            0.1659228801727295
+          ],
+          "best_dense_distance": 0.12134003639221191,
+          "hit_rank": 2
+        },
+        {
+          "id": "green_04",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "coffee-drying-review-2026",
+            "itc-coffee-guide-2021",
+            "grinding-nature-2016"
+          ],
+          "distances": [
+            0.11654126644134521,
+            0.12044394016265869,
+            0.13751167058944702,
+            0.15534383058547974,
+            0.16403621435165405
+          ],
+          "best_dense_distance": 0.11654126644134521,
+          "hit_rank": 4
+        },
+        {
+          "id": "green_05",
+          "expected": [
+            "itc-coffee-guide-2021"
+          ],
+          "retrieved": [
+            "coffee-drying-review-2026",
+            "itc-coffee-guide-2021",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.11209100484848022,
+            0.16518712043762207,
+            0.14166325330734253,
+            0.1633332371711731,
+            0.14832079410552979
+          ],
+          "best_dense_distance": 0.11209100484848022,
+          "hit_rank": 2
+        },
+        {
+          "id": "brew_01",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "seninde-coffee-flavor-2020",
+            "schmieder-espresso-2023",
+            "grinding-nature-2016",
+            "extraction-review-2020",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.14353686571121216,
+            0.14087176322937012,
+            0.1419665813446045,
+            0.1399136781692505,
+            0.1532166600227356
+          ],
+          "best_dense_distance": 0.13418257236480713,
+          "hit_rank": 5
+        },
+        {
+          "id": "brew_02",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "extraction-review-2020",
+            "genovese-brewing-review-2025",
+            "cold-brew-grind-time-2019",
+            "genovese-brewing-review-2025",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.1333550214767456,
+            0.1519310474395752,
+            0.1619875431060791,
+            0.15438461303710938,
+            0.1615111231803894
+          ],
+          "best_dense_distance": 0.1333550214767456,
+          "hit_rank": 2
+        },
+        {
+          "id": "brew_03",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "extraction-review-2020",
+            "genovese-brewing-review-2025",
+            "extraction-review-2020",
+            "seninde-coffee-flavor-2020"
+          ],
+          "distances": [
+            0.10959571599960327,
+            0.1368030309677124,
+            0.1525181531906128,
+            0.1522735357284546,
+            0.16634976863861084
+          ],
+          "best_dense_distance": 0.10959571599960327,
+          "hit_rank": 1
+        },
+        {
+          "id": "brew_04",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "genovese-brewing-review-2025",
+            "schmieder-espresso-2023",
+            "extraction-review-2020",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.13974297046661377,
+            0.1558120846748352,
+            0.17074215412139893,
+            0.17770344018936157,
+            0.1749945878982544
+          ],
+          "best_dense_distance": 0.13974297046661377,
+          "hit_rank": 1
+        },
+        {
+          "id": "brew_05",
+          "expected": [
+            "genovese-brewing-review-2025"
+          ],
+          "retrieved": [
+            "genovese-brewing-review-2025",
+            "extraction-review-2020",
+            "schmieder-espresso-2023",
+            "itc-coffee-guide-2021",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.1422351598739624,
+            0.15167170763015747,
+            0.1637919545173645,
+            0.17379635572433472,
+            0.18129539489746094
+          ],
+          "best_dense_distance": 0.1422351598739624,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_01",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "genovese-brewing-review-2025",
+            "sca-temperature-2026",
+            "extraction-review-2020"
+          ],
+          "distances": [
+            0.10282278060913086,
+            0.1037643551826477,
+            0.1652907133102417,
+            0.15864741802215576,
+            0.11286407709121704
+          ],
+          "best_dense_distance": 0.10282278060913086,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_02",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "sca-temperature-2026",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "coffee-flavor-review-2020"
+          ],
+          "distances": [
+            0.13359087705612183,
+            0.17660033702850342,
+            0.17307335138320923,
+            0.18675017356872559,
+            0.19549018144607544
+          ],
+          "best_dense_distance": 0.13359087705612183,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_03",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "sca-temperature-2026",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.11456179618835449,
+            0.14101791381835938,
+            0.1555745005607605,
+            0.156938374042511,
+            0.1761319637298584
+          ],
+          "best_dense_distance": 0.11456179618835449,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_04",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "grinding-nature-2016",
+            "coffee-fermentation-microbes-2025"
+          ],
+          "distances": [
+            0.17706090211868286,
+            0.16143494844436646,
+            0.17848718166351318,
+            0.19699186086654663,
+            null
+          ],
+          "best_dense_distance": 0.16143494844436646,
+          "hit_rank": 1
+        },
+        {
+          "id": "espresso_05",
+          "expected": [
+            "schmieder-espresso-2023"
+          ],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023",
+            "schmieder-espresso-2023"
+          ],
+          "distances": [
+            0.12207651138305664,
+            0.15746378898620605,
+            0.17650306224822998,
+            0.1715933084487915,
+            0.18809229135513306
+          ],
+          "best_dense_distance": 0.12207651138305664,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_01",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.13098526000976562,
+            0.14037829637527466,
+            0.14794087409973145,
+            0.13735830783843994,
+            0.1557978391647339
+          ],
+          "best_dense_distance": 0.13098526000976562,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_02",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.1672060489654541,
+            0.1664021611213684,
+            0.19128113985061646,
+            0.18924379348754883,
+            0.18676048517227173
+          ],
+          "best_dense_distance": 0.1664021611213684,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_03",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "peru-coffee-agroforestry-2020"
+          ],
+          "distances": [
+            0.1261826753616333,
+            0.14530742168426514,
+            0.16378968954086304,
+            0.15278315544128418,
+            0.167310893535614
+          ],
+          "best_dense_distance": 0.1261826753616333,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_04",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "smrke-storage-2022",
+            "seninde-coffee-flavor-2020",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.09591346979141235,
+            0.1308305263519287,
+            0.12608277797698975,
+            0.13130319118499756,
+            0.13852053880691528
+          ],
+          "best_dense_distance": 0.09591346979141235,
+          "hit_rank": 1
+        },
+        {
+          "id": "storage_05",
+          "expected": [
+            "smrke-storage-2022"
+          ],
+          "retrieved": [
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022"
+          ],
+          "distances": [
+            0.15512323379516602,
+            0.190393328666687,
+            0.19262897968292236,
+            0.19097721576690674,
+            0.1909911036491394
+          ],
+          "best_dense_distance": 0.15512323379516602,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_01",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.12491762638092041,
+            0.12640559673309326,
+            0.13398808240890503,
+            0.16793251037597656,
+            0.17353779077529907
+          ],
+          "best_dense_distance": 0.12491762638092041,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_02",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.09221041202545166,
+            0.1332741379737854,
+            0.14186209440231323,
+            0.1179240345954895,
+            0.16468757390975952
+          ],
+          "best_dense_distance": 0.09221041202545166,
+          "hit_rank": 2
+        },
+        {
+          "id": "safety_03",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.12618422508239746,
+            0.13167428970336914,
+            0.1446743607521057,
+            0.13189584016799927,
+            0.1350494623184204
+          ],
+          "best_dense_distance": 0.12618422508239746,
+          "hit_rank": 1
+        },
+        {
+          "id": "safety_04",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "fao-arabica-manual",
+            "codex-coffee-safety-2009",
+            "fao-arabica-manual"
+          ],
+          "distances": [
+            0.150301992893219,
+            0.1499013900756836,
+            0.16139757633209229,
+            0.17834514379501343,
+            0.19191759824752808
+          ],
+          "best_dense_distance": 0.1499013900756836,
+          "hit_rank": 4
+        },
+        {
+          "id": "safety_05",
+          "expected": [
+            "codex-coffee-safety-2009"
+          ],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021",
+            "itc-coffee-guide-2021",
+            "organic-coffee-rust-2021",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.11426383256912231,
+            0.12362450361251831,
+            0.15973281860351562,
+            0.17231714725494385,
+            0.14953947067260742
+          ],
+          "best_dense_distance": 0.11426383256912231,
+          "hit_rank": 1
+        },
+        {
+          "id": "abstain_01",
+          "expected": [],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "itc-coffee-guide-2021",
+            "coffee-agroforestry-climate-meta-2025",
+            "coffee-leaf-rust-kenya-2021",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.26323676109313965,
+            0.26648855209350586,
+            0.26800912618637085,
+            0.26846468448638916,
+            0.2686119079589844
+          ],
+          "best_dense_distance": 0.26323676109313965,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_02",
+          "expected": [],
+          "retrieved": [
+            "schmieder-espresso-2023",
+            "wcr-coffee-varieties",
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021",
+            "grinding-nature-2016"
+          ],
+          "distances": [
+            0.2857702970504761,
+            0.28678250312805176,
+            0.28981757164001465,
+            0.2908335328102112,
+            0.2936530113220215
+          ],
+          "best_dense_distance": 0.2857702970504761,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_03",
+          "expected": [],
+          "retrieved": [
+            "sca-temperature-2026",
+            "sca-pourover-guide",
+            "extraction-review-2020",
+            "codex-coffee-safety-2009",
+            "itc-coffee-guide-2021"
+          ],
+          "distances": [
+            0.21170580387115479,
+            0.23794251680374146,
+            0.22792422771453857,
+            0.2411089539527893,
+            0.21726274490356445
+          ],
+          "best_dense_distance": 0.21170580387115479,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_04",
+          "expected": [],
+          "retrieved": [
+            "smrke-storage-2022",
+            "itc-coffee-guide-2021",
+            "smrke-storage-2022",
+            "genovese-brewing-review-2025",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.23146331310272217,
+            0.23577553033828735,
+            0.2345457673072815,
+            0.2368330955505371,
+            0.2379787564277649
+          ],
+          "best_dense_distance": 0.21457666158676147,
+          "hit_rank": null
+        },
+        {
+          "id": "abstain_05",
+          "expected": [],
+          "retrieved": [
+            "codex-coffee-safety-2009",
+            "peru-coffee-agroforestry-2020",
+            "codex-coffee-safety-2009",
+            "wcr-coffee-varieties",
+            "genovese-brewing-review-2025"
+          ],
+          "distances": [
+            0.25221240520477295,
+            0.24963229894638062,
+            0.25755107402801514,
+            0.23962587118148804,
+            null
+          ],
+          "best_dense_distance": 0.23962587118148804,
+          "hit_rank": null
+        }
+      ]
+    }
+  }
+}

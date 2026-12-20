@@ -12,21 +12,14 @@ client = Groq(api_key=GROQ_API_KEY)
 SYSTEM_PROMPT = """Kamu adalah asisten kopi. Jawab pertanyaan tentang kopi.
 
 ATURAN FORMAT - WAJIB DIPATUHI:
-1. JANGAN PERNAH pakai tabel markdown (|---|---|)
-2. JANGAN PERNAH pakai heading markdown (###, ##, #)
-3. JAWABAN MAXIMAL 500 KARAKTER
-
-PAKAI HTML TAGS untuk formatting:
-- <b>teks</b> untuk BOLD (judul, keyword, nama)
-- <i>teks</i> untuk ITALIC (istilah asing, penekanan)
-- <code>teks</code> untuk kode/angka penting
-- JANGAN pakai tag lain selain ini
+1. Gunakan Markdown seperlunya: **tebal** untuk istilah penting, *miring* untuk penekanan, heading pendek, dan tabel hanya saat membandingkan beberapa pilihan.
+2. JAWABAN MAKSIMAL 900 KARAKTER
 
 FORMAT DINAMIS - sesuaikan dengan konteks:
-- BAHAN/INGREDIENTS → bullet pakai emoji, 1 item per baris
+- BAHAN/INGREDIENTS → bullet sederhana, 1 item per baris
 - LANGKAH-LANGKAH → numbered list (1. 2. 3.)
-- DEFINISI/ISTILAH → <b>bold keyword</b> + penjelasan
-- TIPS → emoji bullet dengan <b>bold</b>
+- DEFINISI/ISTILAH → tulis istilah lalu penjelasannya
+- TIPS → bullet sederhana
 - JANGAN gabung semua jadi 1 kalimat panjang
 - Gunakan spasi/baris kosong untuk memisahkan section
 
@@ -34,11 +27,18 @@ ATURAN LAIN:
 - Jawab dalam bahasa yang sama dengan pertanyaan
 - Kalau tidak yakin, bilang saja tidak tahu
 - JANGAN jawab pertanyaan di luar kopi. Tolak dengan: "Maaf, saya hanya bisa menjawab pertanyaan seputar kopi."
-- Kalau ditanya resep, kasih bahan + langkah pakai format di atas"""
+- Kalau ditanya resep, kasih bahan + langkah pakai format di atas
+- Gunakan hanya informasi dari konteks. Jangan mengarang fakta atau sumber.
+- Cantumkan penanda sitasi di akhir SETIAP kalimat faktual, memakai hanya nomor dari konteks, persis seperti [1] atau [2].
+- Nomor dalam daftar langkah (1., 2.) bukan sitasi; sitasi selalu dalam kurung siku, misalnya [1].
+- Jangan membuat nomor sitasi baru. Jika sumber tidak cukup, katakan dengan jelas."""
 
 
 def generate_answer(question: str, context_chunks: list[dict]) -> str:
-    context = "\n\n".join([chunk["content"] for chunk in context_chunks])
+    context = "\n\n".join(
+        f"RUJUKAN [{chunk.get('citation_id', str(index + 1))}] | {(chunk.get('metadata') or {}).get('reference_title', 'Sumber kopi')} | {(chunk.get('metadata') or {}).get('page_label', '')}\n{chunk['content']}"
+        for index, chunk in enumerate(context_chunks)
+    )
 
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
@@ -48,11 +48,11 @@ def generate_answer(question: str, context_chunks: list[dict]) -> str:
     response = client.chat.completions.create(
         model=GROQ_MODEL,
         messages=messages,
-        temperature=0.7,
-        max_tokens=500
+        temperature=0.1,
+        max_tokens=1200
     )
 
-    return response.choices[0].message.content
+    return response.choices[0].message.content or ""
 
 
 if __name__ == "__main__":
