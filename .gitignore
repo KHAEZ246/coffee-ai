@@ -23,3 +23,4 @@ data/coffee_chats.sqlite3-wal
 
 # OS files
 .DS_Store
+reports/
