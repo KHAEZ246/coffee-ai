@@ -13,7 +13,7 @@ Asisten kopi berbasis RAG dengan bot Telegram dan antarmuka web lokal. Jawaban w
 - 52 ringkasan kopi berbahasa Indonesia bersumber dimasukkan ke koleksi embedding saat aplikasi web pertama kali dijalankan.
 - Bot Telegram tetap tersedia melalui `main.py`.
 
-## Menjalankan
+## Menjalankan 
 
 ```powershell
 uv sync
